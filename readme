@@ -1,0 +1,63 @@
+📌 Lista de Tarefas (To‑Do List)
+
+Projeto de uma lista de tarefas simples feita com HTML, CSS e JavaScript, onde o usuário pode:
+
+✔️ Adicionar novas tarefas
+✔️ Marcar tarefas como concluídas
+✔️ Remover tarefas concluídas ou não concluídas
+
+Este projeto foi criado com base nos vídeos do canal Programação Web no YouTube, especialmente no curso completo de JavaScript.
+Canal: https://www.youtube.com/@programacaoweb
+
+📁 Estrutura do Projeto
+├── index.html
+├── CSS
+│   └── style.css
+├── JS
+│   └── script.js
+└── README.md
+🚀 Tecnologias Utilizadas
+
+HTML5 – Estrutura da página
+
+CSS3 – Estilização responsiva
+
+JavaScript – Funcionalidade da lista de tarefas
+
+🧠 Funcionalidades
+➕ Adicionar tarefa
+
+Clique no botão ou aperte Enter para adicionar uma nova tarefa à lista.
+
+✅ Marcar como concluída
+
+Clique na tarefa para marcá‑la como concluída (riscada).
+
+❌ Excluir tarefa
+
+Clique no ícone de lixeira para remover a tarefa da lista.
+
+📦 Como Executar
+
+Clone o repositório ou baixe o conteúdo
+
+Abra o arquivo index.html no navegador
+
+Pronto! Agora você pode adicionar, concluir e excluir tarefas
+
+📚 Inspiração
+
+Este projeto foi desenvolvido com base nos ensinamentos do canal Programação Web no YouTube — Curso de JavaScript Completo
+🔗 https://www.youtube.com/@programacaoweb
+
+🛠 Melhorias Futuras
+
+Salvar tarefas no LocalStorage
+
+Filtrar tarefas (ex.: mostrar apenas concluídas)
+
+Tema Escuro / Claro
+
+❤️ Agradecimentos
+
+Obrigado ao canal Programação Web pela explicação clara e didática sobre JavaScript e criação de projetos práticos!
